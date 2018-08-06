@@ -2,6 +2,7 @@ Immediate milestones:
 
 * submit current to PyPI
 * migrate documentation from pythonhosted.org (to readthedocs.org?)
+* grants of write privileges
 * write "PyPDF4 'Hello, World'" page
 * document version compatibility
 * more announcements
