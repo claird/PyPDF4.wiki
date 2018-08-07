@@ -1,6 +1,6 @@
 Immediate milestones:
 
-* submit current to PyPI
+* submit current to PyPI [1.27.0 on 7 August 2018]
 * migrate documentation from pythonhosted.org (to readthedocs.org?)
 * grants of write privileges
 * write "PyPDF4 'Hello, World'" page
