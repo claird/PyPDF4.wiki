@@ -6,6 +6,7 @@ Immediate milestones:
 * write "PyPDF4 'Hello, World'" page
 * document version compatibility
 * more announcements
+* pylintrc
 * think about tasks vs. pull requests
 * think about where to host docs
 * update old docs
