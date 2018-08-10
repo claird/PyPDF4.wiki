@@ -1,3 +1,5 @@
+This Wiki page serves as PyPDF4's **roadmap**.
+
 Immediate milestones:
 
 * [[GDPR]] (!  We've been advised that care is necessary in the transition from PyPDF2 to PyPDF4.  [[Phaseit]] needs to take a day or two to assess its liability and responsibilities.)
