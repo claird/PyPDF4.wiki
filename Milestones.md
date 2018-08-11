@@ -8,6 +8,7 @@ Immediate milestones:
 * grants of write privileges
 * write "PyPDF4 'Hello, World'" page
 * document version compatibility
+* release version that is pylint-clean
 * more announcements
 * pylintrc
 * think about tasks vs. pull requests
