@@ -6,7 +6,7 @@ Immediate milestones:
 * submit current to [[PyPI]] [1.27.0 on 7 August 2018]
 * migrate documentation from pythonhosted.org (to readthedocs.org?)
 * grants of write privileges
-* write "PyPDF4 'Hello, World'" page
+* write "PyPDF4 'Hello, World'" page--the samples and such are in worse shape than I realized
 * document version compatibility
 * release version that is pylint-clean
 * more announcements
