@@ -2,4 +2,4 @@
 
 Useful pages you can navigate:
 
-	* [[Contribution rules|Contributing.md]]
+	* [[Contribution rules|Contributing]]
