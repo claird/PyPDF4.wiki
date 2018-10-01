@@ -1,9 +1,7 @@
-Features vs. fixes
+# Community priorities
 
-compatible with which versions of Python
-
-Target:  strict or liberal PDF interpretation
-
-Documentation
-
-service levels
+* Features vs. fixes
+* compatible with which versions of Python
+* Target:  strict or liberal PDF interpretation
+* Documentation
+* service levels
