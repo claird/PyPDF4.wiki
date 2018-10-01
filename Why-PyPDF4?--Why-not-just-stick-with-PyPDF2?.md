@@ -1,4 +1,4 @@
-[... eventually explain more ...]
+*[... eventually explain more ...]*
 
 Short version:  [[PyPDF4]] is a clean break designed to do what [[PyPDF2]] did,
 but on a more sustainable, business-worthy basis.  Yes, in principle we could

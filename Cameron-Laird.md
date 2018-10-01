@@ -1,3 +1,3 @@
-Notice the name of this project:  'claird/PyPDF4'.  'claird' is Cameron Laird,
+Notice the name of this project:  `claird/PyPDF4`.  'claird' is Cameron Laird,
 vice president of [[Phaseit]], Inc., voting member of
 [the PSF](https://www.python.org/psf/), author, ...
