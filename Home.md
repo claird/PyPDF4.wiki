@@ -3,3 +3,4 @@
 Useful pages you can navigate:
 
 * [[Contribution rules|Contributing]]
+* [[Project milestones|Milestones]]
