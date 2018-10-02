@@ -6,11 +6,11 @@ Immediate milestones:
 from [[PyPDF2]] to PyPDF4.  [[Phaseit]] needs to take a day or two to assess
 its liability and responsibilities.)
 * Submit current to [[PyPI]] [1.27.0 on 7 August 2018]
-* Correct Tests/test_filters.py
+* Correct `tests/test_filters.py`
 * Migrate documentation from pythonhosted.org (to readthedocs.org?)
 * Grants of write privileges
-* Write "PyPDF4 'Hello, World'" page -- the samples and such are in worse shape
-than I realized
+* ~Write "PyPDF4 'Hello, World'" page -- the samples and such are in worse shape
+than I realized~ Possibly completed by PR #14
 * Document version compatibility
 * Release version that is Pylint-clean
 * More announcements
