@@ -53,6 +53,9 @@ code.
 4. Other small but conventional rules apply too: right spacing between
 operators and operands, parentheses, etc.
 
+## Project Versioning
+PyPDF conforms to [Semantic Versioning](https://semver.org/). The rules on how to adhere to this versioning scheme are carefully described in the relative page.
+
 ## Expanding the Contribution Guidelines
 Keep it succinct. Developers might not have the time to fully peruse digital
 scrolls and the time required to read them might affect how much of the
